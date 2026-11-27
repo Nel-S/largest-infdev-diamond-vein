@@ -1,3 +1,3 @@
-# Infdev Largest Diamond Vein
+# <s>Infdev Largest Diamond Vein</s>
 
-Code for finding the largest (intersection of) diamond veins between Java Infdev 20100325 and Infdev 20100617-1, during which diamond veins generated twice as large compared to later versions.
+This project was originally intended to find the largest (intersection of) diamond veins between Java Infdev 20100325 and Infdev 20100617-1, during which diamond veins generated twice as large compared to later versions. However, it was never finished, and [a different user](https://www.reddit.com/user/Yikyuwu/) has now found the largest such veins through a completely independent search of her own (https://www.reddit.com/r/GoldenAgeMinecraft/comments/1xqx8vk/94_diamond_ore_in_one_vein_and_its_in_every/ for a 94 diamond vein, the largest before the Far Lands; https://discord.com/channels/720723932738486323/1386441168346153090/1573252628828127232 in the Minecraft@Home Discord server for an up-to-108 diamond vein, the largest after the Far Lands), rendering this repository obsolete.
